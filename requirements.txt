@@ -4,6 +4,6 @@ uvicorn==0.27.1
 requests==2.32.2
 python-dotenv==1.0.1
 sqlalchemy==2.0.28
-pytest==8.0.2
+pytest==9.0.3
 xmltodict==0.13.0
 psutil==5.9.8 
